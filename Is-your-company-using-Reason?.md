@@ -6,3 +6,5 @@ If so, please add it here, along with a logo! We'll periodically check this page
 [![ephox](https://user-images.githubusercontent.com/1909539/29704218-bc6468ae-892d-11e7-89f4-8428bed75b49.png)](https://www.ephox.com)
 
 [![viska](https://user-images.githubusercontent.com/1909539/29704221-be69ac54-892d-11e7-88f3-9fb98e4b1ca4.png)](https://www.viska.com/)
+
+![BeOpinion](https://user-images.githubusercontent.com/1688645/30201635-c547dcd6-947b-11e7-9427-6dba82f3d6fc.png)
