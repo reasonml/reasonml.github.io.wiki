@@ -12,3 +12,5 @@ If so, please add it here, along with a logo! We'll periodically check this page
 [![Toughbyte](https://cdn-images-1.medium.com/max/184/1*KbN3JL5ZHZAJyqoV0EHuMg@2x.png)](https://toughbyte.com)
 
 [<img src="https://user-images.githubusercontent.com/1246875/30254734-08aa0f42-96e0-11e7-808e-381b45590d20.png" alt="Broadsheet" width="330" height="60" />](https://www.broadsheet.com.au)
+
+[![WOW air](https://valholl-prd.wowair.com/css/i/sitelogo.svg)](https://www.wowair.com/)
