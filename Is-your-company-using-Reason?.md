@@ -17,4 +17,4 @@ If so, please add it here, along with a logo! We'll periodically check this page
 
 [![Sentia](https://raw.githubusercontent.com/SentiaAnalytics/assets/master/logo/Sentia_primary_250px.jpg)](https://sentia.ai)
 
-[![Socialtables](https://d33wubrfki0l68.cloudfront.net/cdacb198b2fe9cdc42791cc15b95851ace130b70/9caf4/images/users/socialtables.png)](www.socialtables.com)
+[![Socialtables](https://d33wubrfki0l68.cloudfront.net/cdacb198b2fe9cdc42791cc15b95851ace130b70/9caf4/images/users/socialtables.png)](https://www.socialtables.com)
