@@ -20,3 +20,5 @@ If so, please add it here, along with a logo! We'll periodically check this page
 [![Socialtables](https://d33wubrfki0l68.cloudfront.net/cdacb198b2fe9cdc42791cc15b95851ace130b70/9caf4/images/users/socialtables.png)](https://www.socialtables.com)
 
 [![Orchard](http://res.cloudinary.com/peterpme/image/upload/c_scale,w_223/v1509415320/orchard-logo_r5yegm.png)](https://www.orchard.ai/)
+
+[![Root](https://storage.googleapis.com/root-bank/artwork/logos/full-150x47.png)](https://root.co.za)
