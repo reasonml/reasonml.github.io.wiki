@@ -22,6 +22,3 @@ If so, please add it here, along with a logo! We'll periodically check this page
 [![Orchard](http://res.cloudinary.com/peterpme/image/upload/c_scale,w_223/v1509415320/orchard-logo_r5yegm.png)](https://www.orchard.ai/)
 
 [![Root](https://storage.googleapis.com/root-bank/artwork/logos/full-150x47.png)](https://root.co.za)
-
-
-[![Root](https://doc-00-1c-docs.googleusercontent.com/docs/securesc/32vbn0squltmmscq5ic7r96mi3ugoh4i/eljk9gcrrrc7tobpa9ico1mtk12r921j/1578297600000/12043073510961061468/12043073510961061468/1myu9_cs1JZEJnWBdqi5MubLIreShfCt-)](https://radity.com)
